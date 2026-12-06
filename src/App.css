@@ -52,6 +52,8 @@ html, body {
 
 .fullscreen-video.contain-mode {
   object-fit: contain;
+  left: 0;          /* phone held upright: no arrows, so the video uses the full width */
+  width: 100vw;
 }
 
 /* אנימציות מעבר */
