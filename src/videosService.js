@@ -8,7 +8,7 @@ function isMobileDevice() {
 
 async function getVideos() {
   const NUMBER_OF_VIDEOS = 12
-  const BASE_URL = 'https://pagmarpullzone.b-cdn.net/final-layout' // עדכון לתיקייה החדשה
+  const BASE_URL = '/final-layout' // videos live in public/final-layout
   const isMobile = isMobileDevice()
 
   const videoList = []
