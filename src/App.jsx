@@ -167,8 +167,8 @@ function App() {
 
       {!isPortrait && (
         <>
-          <button className="nav-btn left" onClick={handlePrev}>‹</button>
-          <button className="nav-btn right" onClick={handleNext}>›</button>
+          <button className="nav-btn left" onClick={handlePrev} aria-label="Previous"><svg viewBox="0 0 12 24"><path d="M11 1 1 12l10 11" /></svg></button>
+          <button className="nav-btn right" onClick={handleNext} aria-label="Next"><svg viewBox="0 0 12 24"><path d="M1 1l10 11L1 23" /></svg></button>
         </>
       )}
 
